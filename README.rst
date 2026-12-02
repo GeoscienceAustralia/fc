@@ -35,7 +35,7 @@ Installation
 
 The easiest way to install Fractional Cover is::
 
-    pip install --extra-index-url=https://packages.dea.ga.gov.au/ fc
+    pip install fractional-cover
 
 This package includes the compiled Fortran extensions to run about 15 times faster than the Python+scipy version
 you get by default without a Fortran compiler.
@@ -186,12 +186,6 @@ joshua.sixsmith@ga.gov.au
 
 **Jeremy Hooke**
 jeremy.hooke@ga.gov.au
-
-**Damien Ayers**
-damien.ayers@ga.gov.au
-
-**Duncan Gray**
-duncan.gray@ga.gov.au
 
 Algorithm developer:
 
